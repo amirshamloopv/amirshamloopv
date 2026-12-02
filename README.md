@@ -85,10 +85,9 @@
 ---
 
 ### 📊 GitHub Stats
-*(در لینک پایین به جای `YOUR_GITHUB_USERNAME` نام کاربری گیت‌هاب خودت را بگذار)*
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0e17&title_color=818cf8&icon_color=06b6d4" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=amirshamloopv&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0e17&title_color=818cf8&icon_color=06b6d4" alt="GitHub Stats" />
 </p>
 
 <!-- Animated Wave Footer -->
@@ -181,10 +180,10 @@
 ---
 
 ### 📊 GitHub Stats
-*(در لینک پایین به جای `YOUR_GITHUB_USERNAME` نام کاربری گیت‌هاب خودت را بگذار)*
+*(در لینک پایین به جای `amirshamloopv` نام کاربری گیت‌هاب خودت را بگذار)*
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0e17&title_color=818cf8&icon_color=06b6d4" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=amirshamloopv&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0e17&title_color=818cf8&icon_color=06b6d4" alt="GitHub Stats" />
 </p>
 
 <!-- Animated Wave Footer -->
