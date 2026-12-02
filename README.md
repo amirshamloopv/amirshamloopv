@@ -1,16 +1,14 @@
-## Hi there 👋
+### سلام، من امیرمحمد شاملو (Amirmohammad Shamloo) هستم 👋
 
-<!--
-**amirshamloopv/amirshamloopv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+توسعه‌دهنده وب، برنامه‌نویس بک‌اند (Python & PHP) و طراح ربات‌های پیشرفته تلگرام و سیستم‌های اتوماسیون.
 
-Here are some ideas to get you started:
+- 🌐 **وب‌سایت رسمی و وبلاگ:** [myamir.ir](https://myamir.ir)
+- 🛠️ **خدمات:** [طراحی سایت و ساخت ربات تلگرام](https://myamir.ir/services.php)
+- 💬 **تلگرام:** [@ami_speedboy](https://t.me/ami_speedboy)
+- 📷 **اینستاگرام:** [@amirshamloopv](https://www.instagram.com/amirshamloopv)
+- 📧 **ایمیل:** amirshamloopv@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### تخصص‌ها و ابزارها
+- **Backend:** Python (FastAPI, Telethon, aiogram), PHP, MySQL
+- **Frontend & SEO:** HTML5, CSS3, Performance Optimization, Technical SEO
+- **Server:** Linux, Apache, Nginx, aaPanel
