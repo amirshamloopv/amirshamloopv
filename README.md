@@ -1,6 +1,8 @@
-<!-- Animated Wave Header -->
+<!-- Official Hosted Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:6366f1,100:06b6d4&height=200&section=header&text=Amirmohammad%20Shamloo&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Web%20Developer&descAlignY=58&descSize=17" alt="Amirmohammad Shamloo Banner" width="100%" />
+  <a href="https://myamir.ir">
+    <img src="https://myamir.ir/assets/img/github-banner.png" alt="Amirmohammad Shamloo Banner" width="100%" />
+  </a>
 </p>
 
 <!-- Animated Typing SVG -->
